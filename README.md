@@ -1,6 +1,6 @@
 # Kira J. Baker-Doyle — Website
 
-A multi-page site modeled on lynnettemawhinney.com, built from your CV.
+A multi-page site built from your CV.
 
 ## Pages
 - `index.html` — Home
