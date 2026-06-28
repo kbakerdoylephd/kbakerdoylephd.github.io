@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+  <rect width="400" height="480" fill="#F2ECDF"/>
+  <circle cx="200" cy="190" r="70" fill="#DCD4C2"/>
+  <path d="M 80 460 Q 80 320 200 320 Q 320 320 320 460 Z" fill="#DCD4C2"/>
+  <g opacity="0.5">
+    <circle cx="90" cy="80" r="4" fill="#C4633A"/>
+    <circle cx="320" cy="100" r="3" fill="#7C9A82"/>
+    <circle cx="340" cy="380" r="4" fill="#7C9A82"/>
+    <circle cx="60" cy="400" r="3" fill="#C4633A"/>
+    <line x1="90" y1="80" x2="320" y2="100" stroke="#1C2541" stroke-width="1"/>
+    <line x1="340" y1="380" x2="60" y2="400" stroke="#1C2541" stroke-width="1"/>
+  </g>
+  <text x="200" y="450" font-family="monospace" font-size="13" fill="#5C6470" text-anchor="middle">Photo coming soon</text>
+</svg>
